@@ -1,0 +1,22 @@
+Each record represents the population of a certain country based on a certain year
+The country name identifies the item
+Population size determines its ranking, and its units are amount of people there
+Each frame represents time period of a certain date
+The continent of the country determines its color
+Yes, data needs numbers to be nonnegative integers and greater than 0
+
+Tested cases that involved countries' population like India through bar chart to see
+how it is like. Result was that they showed the bars printed, but encounted issues like
+error of self.width and self.height
+
+One period was January 2025 dataset, its records became a chart, as I imported chart to
+dataset, and converted it to a chart. It knew what country to place at what order, as it
+looked at the values of the population, and placed the more popoulus one first and the least
+last. 
+
+One issue was the self.width and self.height error, and i fixed it by defining the components
+before in the code so that it actually creates the chart.
+
+Neither of teh ranks change between 2 periods because India has a way higher population than 
+USA in recent times, and USA has way higher population than UK, so the ranks won't change at
+all.
