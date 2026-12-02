@@ -17,6 +17,6 @@ last.
 One issue was the self.width and self.height error, and i fixed it by defining the components
 before in the code so that it actually creates the chart.
 
-Neither of teh ranks change between 2 periods because India has a way higher population than 
+Neither of the ranks change between 2 periods because India has a way higher population than 
 USA in recent times, and USA has way higher population than UK, so the ranks won't change at
 all.
