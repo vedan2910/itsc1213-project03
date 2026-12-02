@@ -1,0 +1,12 @@
+Edge Case Population Test
+Population (thousands)
+Source: Custom test cases
+
+period,name,detail,value,category
+2022-01-01,Country Alpha,Eastern Asia,500,Asia
+2020-01-01,Country Beta,Eastern Europe,300,Europe
+2020-01-01,Country Alpha,Eastern Asia,300,Asia
+2021-01-01,Country Gamma,Western Africa,0,Africa
+2020-01-01,Country Delta,South America,0,Latin America and the Caribbean
+2020-01-01,Country Epsilon,Western Europe,100,Europe
+2021-01-01,Country Alpha,Eastern Asia,400,Asia
